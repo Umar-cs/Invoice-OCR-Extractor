@@ -54,11 +54,6 @@ streamlit run ocr.py
 - Prototype finance-document parsing
 - Build a starting point for AP automation tools
 
-## Project Description for GitHub
-
-Use this as the short repository description:
-
-**Extract invoice fields and tables from PDF files using Streamlit, PyMuPDF, regex, and Tabula.**
 
 ## Future Improvements
 
@@ -68,6 +63,3 @@ Use this as the short repository description:
 - Add confidence scores for extracted fields
 - Improve validation for totals and banking details
 
-## License
-
-Add your preferred license before publishing if you want others to reuse the project.
